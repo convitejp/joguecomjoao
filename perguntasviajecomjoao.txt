@@ -1,0 +1,1495 @@
+Qual oceano banha o Japão?;
+Atlântico;
+Índico;
+Pacífico;
+Glacial Ártico;
+Pacífico;
+|
+
+Qual é a capital da Austrália?;
+Sydney;
+Melbourne;
+Canberra;
+Perth;
+Canberra;
+|
+
+Em qual continente fica o Egito?;
+África;
+Ásia;
+Europa;
+Oceania;
+África;
+|
+
+Qual é o país de maior extensão territorial do mundo?;
+Canadá;
+China;
+Estados Unidos;
+Rússia;
+Rússia;
+|
+
+Onde está localizado o Deserto do Saara?;
+América do Sul;
+África;
+Ásia;
+Europa;
+África;
+|
+
+Qual é a capital do Canadá?;
+Toronto;
+Ottawa;
+Vancouver;
+Montreal;
+Ottawa;
+|
+
+Qual é o menor país do mundo em território?;
+Mônaco;
+Malta;
+Vaticano;
+San Marino;
+Vaticano;
+|
+
+Qual país é conhecido como “Terra do Sol Nascente”?;
+China;
+Japão;
+Coreia do Sul;
+Tailândia;
+Japão;
+|
+
+Qual é a capital de Portugal?;
+Porto;
+Lisboa;
+Braga;
+Coimbra;
+Lisboa;
+|
+
+A Groenlândia pertence a qual reino?;
+Reino Unido;
+Dinamarca;
+Noruega;
+Suécia;
+Dinamarca;
+|
+
+Qual é a capital da Argentina?;
+Córdoba;
+Rosário;
+Buenos Aires;
+Mendoza;
+Buenos Aires;
+|
+
+Qual é o maior oceano do planeta?;
+Atlântico;
+Índico;
+Pacífico;
+Antártico;
+Pacífico;
+|
+
+Qual cordilheira abriga o Everest?;
+Andes;
+Himalaia;
+Alpes;
+Rochosas;
+Himalaia;
+|
+
+Qual é a capital da Nigéria?;
+Lagos;
+Abuja;
+Kano;
+Ibadan;
+Abuja;
+|
+
+Qual país tem o maior número de ilhas?;
+Indonésia;
+Filipinas;
+Suécia;
+Japão;
+Suécia;
+|
+
+Qual é o estreito entre a Espanha e o Marrocos?;
+Bósforo;
+Gibraltar;
+Dardanelos;
+Málaca;
+Gibraltar;
+|
+
+Qual é a capital da Turquia?;
+Istambul;
+Ancara;
+Esmirna;
+Bursa;
+Ancara;
+|
+
+Qual mar banha a costa leste da Itália?;
+Mar do Norte;
+Mar Adriático;
+Mar Egeu;
+Mar Cáspio;
+Mar Adriático;
+|
+
+Qual país é atravessado pela Linha do Equador e o Trópico de Capricórnio?;
+Brasil;
+Indonésia;
+Colômbia;
+Quênia;
+Brasil;
+|
+
+Qual é a capital do Marrocos?;
+Casablanca;
+Rabat;
+Fez;
+Tânger;
+Rabat;
+|
+
+Qual é o maior lago de água doce em volume do mundo?;
+Vostok;
+Tanganica;
+Baikal;
+Vitória;
+Baikal;
+|
+
+Qual deserto fica no Chile?;
+Saara;
+Gobi;
+Atacama;
+Kalahari;
+Atacama;
+|
+
+Qual país tem formato frequentemente comparado a uma bota?;
+Grécia;
+Itália;
+Croácia;
+Portugal;
+Itália;
+|
+
+Qual é a capital da Nova Zelândia?;
+Auckland;
+Wellington;
+Christchurch;
+Hamilton;
+Wellington;
+|
+
+Qual é a capital da Suécia?;
+Oslo;
+Helsinque;
+Estocolmo;
+Copenhague;
+Estocolmo;
+|
+
+Qual é o canal que liga o Mar Mediterrâneo ao Mar Vermelho?;
+Panamá;
+Suez;
+Corinto;
+Kiel;
+Suez;
+|
+
+Qual país sul-americano não tem saída para o mar?;
+Uruguai;
+Equador;
+Paraguai;
+Venezuela;
+Paraguai;
+|
+
+Qual é a capital do Peru?;
+Cusco;
+Lima;
+Arequipa;
+Trujillo;
+Lima;
+|
+
+Qual cidade é conhecida como “Cidade Luz”?;
+Londres;
+Paris;
+Roma;
+Viena;
+Paris;
+|
+
+Qual continente tem o maior número de países?;
+África;
+Europa;
+Ásia;
+América;
+África;
+|
+
+Qual é a capital da Ucrânia?;
+Kiev;
+Kharkiv;
+Lviv;
+Odessa;
+Kiev;
+|
+
+Qual mar é quase totalmente rodeado pela Rússia?;
+Mar do Caribe;
+Mar de Barents;
+Mar Negro;
+Mar Cáspio;
+Mar Cáspio;
+|
+
+Qual país tem duas cidades separadas por um canal: Buda e Peste?;
+Áustria;
+Hungria;
+Romênia;
+Bulgária;
+Hungria;
+|
+
+Qual é a capital da Etiópia?;
+Nairóbi;
+Adis Abeba;
+Cartum;
+Kampala;
+Adis Abeba;
+|
+
+Qual monólito fica na Austrália Central?;
+Uluru (Ayers Rock);
+Sigiriya;
+Stone Mountain;
+Giant’s Causeway;
+Uluru (Ayers Rock);
+|
+
+Qual é a capital do Vietnã?;
+Cidade de Ho Chi Minh;
+Hanói;
+Da Nang;
+Hue;
+Hanói;
+|
+
+Qual país abriga Machu Picchu?;
+Bolívia;
+Peru;
+Chile;
+Equador;
+Peru;
+|
+
+Qual é a capital da Holanda (Países Baixos)?;
+Roterdã;
+Haia;
+Amsterdã;
+Utrecht;
+Amsterdã;
+|
+
+Qual é a maior ilha do Mediterrâneo?;
+Sardenha;
+Chipre;
+Sicília;
+Creta;
+Sicília;
+|
+
+Qual é a capital da Noruega?;
+Oslo;
+Bergen;
+Trondheim;
+Stavanger;
+Oslo;
+|
+
+Qual país é famoso pelos moinhos e tulipas?;
+Bélgica;
+Países Baixos;
+Dinamarca;
+Alemanha;
+Países Baixos;
+|
+
+Qual é a capital do México?;
+Guadalajara;
+Monterrey;
+Cidade do México;
+Puebla;
+Cidade do México;
+|
+
+Qual mar separa a Arábia da África?;
+Mar Negro;
+Mar Vermelho;
+Mar Arábico;
+Mar Egeu;
+Mar Vermelho;
+|
+
+Qual país tem a cidade de Marrakech?;
+Argélia;
+Tunísia;
+Marrocos;
+Egito;
+Marrocos;
+|
+
+Qual é a capital da Tailândia?;
+Chiang Mai;
+Phuket;
+Bangcoc;
+Pattaya;
+Bangcoc;
+|
+
+Qual é a capital da Finlândia?;
+Taline;
+Helsinque;
+Riga;
+Vilnius;
+Helsinque;
+|
+
+Qual região italiana é famosa por canais e gôndolas?;
+Lácio;
+Vêneto;
+Lombardia;
+Toscana;
+Vêneto;
+|
+
+Qual país é atravessado pelos Alpes e tem quatro línguas oficiais?;
+Áustria;
+Suíça;
+França;
+Itália;
+Suíça;
+|
+
+Qual é a capital da Grécia?;
+Salônica;
+Atenas;
+Patras;
+Heraclião;
+Atenas;
+|
+
+Qual é a capital da Coreia do Sul?;
+Busan;
+Seul;
+Incheon;
+Daegu;
+Seul;
+|
+
+Qual é a capital do Quênia?;
+Nairóbi;
+Dodoma;
+Kampala;
+Dar es Salaam;
+Nairóbi;
+|
+
+Qual país abriga as Cataratas do Iguaçu junto com o Brasil?;
+Uruguai;
+Paraguai;
+Argentina;
+Chile;
+Argentina;
+|
+
+Qual é a capital da Arábia Saudita?;
+Jidá;
+Riade;
+Meca;
+Medina;
+Riade;
+|
+
+Qual é o lago entre Israel e Jordânia também chamado de Mar da Galileia?;
+Lago Vitória;
+Lago Ness;
+Lago Tiberíades;
+Lago Ontário;
+Lago Tiberíades;
+|
+
+Qual é a capital da Irlanda?;
+Cork;
+Dublin;
+Galway;
+Limerick;
+Dublin;
+|
+
+Qual arquipélago português fica no Atlântico Norte e tem Ponta Delgada?;
+Açores;
+Madeira;
+Canárias;
+Baleares;
+Açores;
+|
+
+Qual país tem a cidade de Dubrovnik?;
+Eslovênia;
+Croácia;
+Bósnia e Herzegovina;
+Sérvia;
+Croácia;
+|
+
+Qual é a capital da Escócia?;
+Glasgow;
+Edimburgo;
+Aberdeen;
+Dundee;
+Edimburgo;
+|
+
+Qual é o idioma oficial do Egito moderno?;
+Árabe;
+Inglês;
+Francês;
+Grego;
+Árabe;
+|
+
+Qual é a capital da Islândia?;
+Akureyri;
+Reiquiavique;
+Keflavík;
+Selfoss;
+Reiquiavique;
+|
+
+Qual país controla o Canal da Mancha junto ao Reino Unido?;
+França;
+Bélgica;
+Países Baixos;
+Dinamarca;
+França;
+|
+
+Qual é a capital da Polônia?;
+Cracóvia;
+Gdańsk;
+Varsóvia;
+Wrocław;
+Varsóvia;
+|
+
+Qual é a capital da Hungria?;
+Debrecen;
+Szeged;
+Budapeste;
+Pécs;
+Budapeste;
+|
+
+Qual é a capital da Suíça?;
+Genebra;
+Berna;
+Zurique;
+Basileia;
+Berna;
+|
+
+Qual país abriga o Taj Mahal?;
+Paquistão;
+Índia;
+Bangladesh;
+Nepal;
+Índia;
+|
+
+Qual é a capital da Malásia?;
+George Town;
+Joer Baru;
+Kuala Lumpur;
+Putrajaya;
+Kuala Lumpur;
+|
+
+Qual é a capital da Colômbia?;
+Medellín;
+Cali;
+Bogotá;
+Barranquilla;
+Bogotá;
+|
+
+Qual país possui o Kilimanjaro?;
+Quênia;
+Tanzânia;
+Uganda;
+Ruanda;
+Tanzânia;
+|
+
+Qual é a capital da Áustria?;
+Salzburgo;
+Viena;
+Graz;
+Innsbruck;
+Viena;
+|
+
+Qual mar banha a costa da Grécia ao leste?;
+Mar Adriático;
+Mar Egeu;
+Mar Tirreno;
+Mar Báltico;
+Mar Egeu;
+|
+
+Qual é a capital do Irã?;
+Shiraz;
+Isfahan;
+Teerã;
+Tabriz;
+Teerã;
+|
+
+Qual é a capital do Chile?;
+Valparaíso;
+Santiago;
+Concepción;
+Antofagasta;
+Santiago;
+|
+
+Qual é a capital da Indonésia?;
+Jacarta;
+Surabaia;
+Bandung;
+Medã;
+Jacarta;
+|
+
+Qual é o desfiladeiro famoso no Arizona, EUA?;
+Grand Canyon;
+Bryce Canyon;
+Antelope Canyon;
+Canyonlands;
+Grand Canyon;
+|
+
+Qual é a capital da Dinamarca?;
+Copenhague;
+Aarhus;
+Odense;
+Aalborg;
+Copenhague;
+|
+
+Qual país abriga a torre inclinada de Pisa?;
+Espanha;
+Itália;
+França;
+Suíça;
+Itália;
+|
+
+Qual é a capital da Bélgica?;
+Antuérpia;
+Bruxelas;
+Bruges;
+Gante;
+Bruxelas;
+|
+
+Qual é a capital da República Tcheca?;
+Brno;
+Praga;
+Ostrava;
+Plzeň;
+Praga;
+|
+
+Qual país tem o deserto de Gobi?;
+China;
+Mongólia;
+Cazaquistão;
+Uzbequistão;
+Mongólia;
+|
+
+Qual é a capital da Nigéria vizinha ao Níger?;
+Abuja;
+Niamey;
+Accra;
+Porto Novo;
+Abuja;
+|
+
+Qual país abriga a cidade de Petra?;
+Israel;
+Jordânia;
+Líbano;
+Síria;
+Jordânia;
+|
+
+Qual é a capital da Romênia?;
+Cluj-Napoca;
+Timișoara;
+Bucareste;
+Iași;
+Bucareste;
+|
+
+Qual estreito separa a Ásia da América no extremo norte?;
+Gibraltar;
+Bering;
+Málaca;
+Dardanelos;
+Bering;
+|
+
+Qual é a capital do Paquistão?;
+Lahore;
+Islamabad;
+Karachi;
+Faisalabad;
+Islamabad;
+|
+
+Qual é a capital da África do Sul legislativa?;
+Pretória;
+Cidade do Cabo;
+Bloemfontein;
+Joanesburgo;
+Cidade do Cabo;
+|
+
+Qual é a capital da Alemanha?;
+Munique;
+Hamburgo;
+Berlim;
+Frankfurt;
+Berlim;
+|
+
+Qual país tem como moeda o iene?;
+Coreia do Sul;
+China;
+Japão;
+Vietnã;
+Japão;
+|
+
+Qual é a capital da Bolívia constitucional?;
+La Paz;
+Santa Cruz;
+Cochabamba;
+Sucre;
+Sucre;
+|
+
+Qual é a capital do Canadá francófono Quebec?;
+Montreal;
+Quebec;
+Trois-Rivières;
+Sherbrooke;
+Quebec;
+|
+
+Qual país abriga o Monte Fuji?;
+Coreia do Norte;
+Japão;
+China;
+Taiwan;
+Japão;
+|
+
+Qual é a capital da Croácia?;
+Split;
+Zadar;
+Zagreb;
+Rijeka;
+Zagreb;
+|
+
+Qual é a capital da Eslováquia?;
+Bratislava;
+Ljubljana;
+Zagreb;
+Sarajevo;
+Bratislava;
+|
+
+Qual país tem capital em Hanói?;
+Camboja;
+Laos;
+Vietnã;
+Mianmar;
+Vietnã;
+|
+
+Qual é a capital do Nepal?;
+Pokhara;
+Lalitpur;
+Biratnagar;
+Catmandu;
+Catmandu;
+|
+
+Qual é a capital de Israel?;
+Tel Aviv;
+Jerusalém;
+Haifa;
+Eilat;
+Jerusalém;
+|
+
+Qual é a capital de Gana?;
+Kumasi;
+Tamale;
+Accra;
+Takoradi;
+Accra;
+|
+
+Qual é a capital do Senegal?;
+Banjul;
+Dacar;
+Conacri;
+Praia;
+Dacar;
+|
+
+Qual país tem capital em Luanda?;
+Moçambique;
+Angola;
+Cabo Verde;
+Guiné-Bissau;
+Angola;
+|
+
+Qual é a capital da Tunísia?;
+Sfax;
+Susa;
+Tunes;
+Biserta;
+Tunes;
+|
+
+Qual é a capital da Argélia?;
+Orã;
+Constantina;
+Argel;
+Annaba;
+Argel;
+|
+
+Qual país abriga o Parque Nacional Kruger?;
+Namíbia;
+Botsuana;
+África do Sul;
+Zimbábue;
+África do Sul;
+|
+
+Qual é a capital da Bulgária?;
+Plovdiv;
+Varna;
+Sófia;
+Burgas;
+Sófia;
+|
+
+Qual é a capital da Sérvia?;
+Novi Sad;
+Belgrado;
+Niš;
+Kragujevac;
+Belgrado;
+|
+
+Qual país tem como capital Doha?;
+Bahrein;
+Catar;
+Kuwait;
+Omã;
+Catar;
+|
+
+Qual é a capital dos Emirados Árabes Unidos?;
+Dubai;
+Abu Dhabi;
+Xarja;
+Al Ain;
+Abu Dhabi;
+|
+
+Qual é a capital do Iraque?;
+Basra;
+Mosul;
+Bagdá;
+Erbil;
+Bagdá;
+|
+
+Qual é a capital da Jordânia?;
+Amã;
+Beirute;
+Damasco;
+Moscou;
+Amã;
+|
+
+Qual país abriga a antiga cidade de Cartago?;
+Egito;
+Líbia;
+Tunísia;
+Marrocos;
+Tunísia;
+|
+
+Qual é a capital do Líbano?;
+Beirute;
+Trípoli;
+Sidon;
+Tiro;
+Beirute;
+|
+
+Qual é a capital de Cuba?;
+Santiago de Cuba;
+Havana;
+Camagüey;
+Holguín;
+Havana;
+|
+
+Qual é a capital da Jamaica?;
+Montego Bay;
+Kingston;
+Portmore;
+Spanish Town;
+Kingston;
+|
+
+Qual é a capital de Barbados?;
+Bridgetown;
+Castries;
+St. John’s;
+Kingstown;
+Bridgetown;
+|
+
+Qual é a capital de Belize?;
+Belize City;
+Belmopan;
+Orange Walk;
+San Ignacio;
+Belmopan;
+|
+
+Qual país tem capital em Manágua?;
+Honduras;
+El Salvador;
+Nicarágua;
+Guatemala;
+Nicarágua;
+|
+
+Qual é a capital da Guatemala?;
+Antígua;
+Cidade da Guatemala;
+Quetzaltenango;
+Escuintla;
+Cidade da Guatemala;
+|
+
+Qual é a capital de Honduras?;
+San Pedro Sula;
+La Ceiba;
+Comayagua;
+Tegucigalpa;
+Tegucigalpa;
+|
+
+Qual país tem capital em San José?;
+Panamá;
+Costa Rica;
+Equador;
+Uruguai;
+Costa Rica;
+|
+
+Qual é a capital do Panamá?;
+Colón;
+David;
+Cidade do Panamá;
+Santiago;
+Cidade do Panamá;
+|
+
+Qual é a capital do Uruguai?;
+Punta del Este;
+Salto;
+Montevidéu;
+Paysandú;
+Montevidéu;
+|
+
+Qual é a capital do Paraguai?;
+Encarnación;
+Assunção;
+Ciudad del Este;
+Concepción;
+Assunção;
+|
+
+Qual é a capital do Equador?;
+Guayaquil;
+Quito;
+Cuenca;
+Manta;
+Quito;
+|
+
+Qual é a capital da Venezuela?;
+Valência;
+Maracaibo;
+Caracas;
+Barcelona;
+Caracas;
+|
+
+Qual é a capital da República Dominicana?;
+Santiago;
+La Romana;
+Santo Domingo;
+San Pedro;
+Santo Domingo;
+|
+
+Qual é a capital de Moçambique?;
+Maputo;
+Beira;
+Nampula;
+Tete;
+Maputo;
+|
+
+Qual é a capital de Cabo Verde?;
+Praia;
+Mindelo;
+Espargos;
+Assomada;
+Praia;
+|
+
+Qual é a capital de Madagascar?;
+Toamasina;
+Antananarivo;
+Mahajanga;
+Fianarantsoa;
+Antananarivo;
+|
+
+Qual é a capital do Camboja?;
+Siem Reap;
+Battambang;
+Nom Pen;
+Sihanoukville;
+Nom Pen;
+|
+
+Qual é a capital de Laos?;
+Luang Prabang;
+Vientiane;
+Savannakhet;
+Pakse;
+Vientiane;
+|
+
+Qual é a capital de Mianmar (Burma)?;
+Yangon;
+Mandalay;
+Naypyidaw;
+Bago;
+Naypyidaw;
+|
+
+Qual é a capital do Sri Lanka?;
+Colombo;
+Kandy;
+Galle;
+Sri Jayawardenepura Kotte;
+Sri Jayawardenepura Kotte;
+|
+
+Qual país abriga a Península Ibérica junto com a Espanha?;
+França;
+Itália;
+Portugal;
+Andorra;
+Portugal;
+|
+
+Qual é a capital de Andorra?;
+Encamp;
+Andorra-a-Velha;
+La Massana;
+Ordino;
+Andorra-a-Velha;
+|
+
+Qual é a capital de Liechtenstein?;
+Vaduz;
+Schaan;
+Balzers;
+Triesen;
+Vaduz;
+|
+
+Qual é a capital de Mônaco?;
+Monte Carlo;
+La Condamine;
+Fontvieille;
+Mônaco;
+Mônaco;
+|
+
+Qual é a capital de San Marino?;
+Dogana;
+San Marino;
+Serravalle;
+Borgo Maggiore;
+San Marino;
+|
+
+Qual é a capital da Eslovênia?;
+Ljubljana;
+Zagreb;
+Sarajevo;
+Podgorica;
+Ljubljana;
+|
+
+Qual país abriga a Praça Vermelha?;
+Ucrânia;
+Bielorrússia;
+Rússia;
+Geórgia;
+Rússia;
+|
+
+Qual é a capital da Geórgia (país)?;
+Kutaisi;
+Batumi;
+Tbilisi;
+Rustavi;
+Tbilisi;
+|
+
+Qual é a capital da Armênia?;
+Gyumri;
+Vanadzor;
+Erevã;
+Stepanavan;
+Erevã;
+|
+
+Qual é a capital do Azerbaijão?;
+Sumqayit;
+Ganja;
+Bacu;
+Nakhchivan;
+Bacu;
+|
+
+Qual é a capital do Cazaquistão?;
+Almaty;
+Astana;
+Shymkent;
+Karaganda;
+Astana;
+|
+
+Qual é a capital do Uzbequistão?;
+Bukhara;
+Samarcanda;
+Tashkent;
+Nukus;
+Tashkent;
+|
+
+Qual é a capital do Quirguistão?;
+Osh;
+Jalal-Abad;
+Bishkek;
+Karakol;
+Bishkek;
+|
+
+Qual é a capital da Mongólia?;
+Darkhan;
+Erdenet;
+Ulan Bator;
+Choibalsan;
+Ulan Bator;
+|
+
+Qual é a capital do Timor-Leste?;
+Baucau;
+Díli;
+Suai;
+Lospalos;
+Díli;
+|
+
+Qual é a capital de Papua-Nova Guiné?;
+Lae;
+Madang;
+Port Moresby;
+Goroka;
+Port Moresby;
+|
+
+Qual é a capital das Filipinas?;
+Cebu;
+Davao;
+Manila;
+Quezon City;
+Manila;
+|
+
+Qual é a capital de Bangladesh?;
+Chattogram;
+Khulna;
+Rajshahi;
+Daca;
+Daca;
+|
+
+Qual é a capital do Afeganistão?;
+Herat;
+Mazar-i-Sharif;
+Cabul;
+Kandahar;
+Cabul;
+|
+
+Qual é a capital do Iêmen?;
+Áden;
+Taiz;
+Hodeida;
+Sana;
+Sana;
+|
+
+Qual é a capital de Omã?;
+Mascate;
+Salalah;
+Nizwa;
+Sohar;
+Mascate;
+|
+
+Qual é a capital do Kuwait?;
+Al Jahra;
+Kuwait;
+Salmiya;
+Hawalli;
+Kuwait;
+|
+
+Qual é a capital do Bahrein?;
+Muharraq;
+Riffa;
+Manama;
+Isa Town;
+Manama;
+|
+
+Qual é a capital do Chipre reconhecida internacionalmente?;
+Nicósia;
+Limassol;
+Lárnaca;
+Famagusta;
+Nicósia;
+|
+
+Qual é a capital da Lituânia?;
+Riga;
+Vilnius;
+Tallinn;
+Kaunas;
+Vilnius;
+|
+
+Qual é a capital da Letônia?;
+Riga;
+Vilnius;
+Tallinn;
+Kaunas;
+Riga;
+|
+
+Qual é a capital da Estônia?;
+Riga;
+Vilnius;
+Tallinn;
+Tartu;
+Tallinn;
+|
+
+Qual é a capital da Bósnia e Herzegovina?;
+Mostar;
+Banja Luka;
+Sarajevo;
+Tuzla;
+Sarajevo;
+|
+
+Qual é a capital de Montenegro?;
+Podgorica;
+Kotor;
+Bar;
+Nikšić;
+Podgorica;
+|
+
+Qual é a capital da Macedônia do Norte?;
+Bitola;
+Tetovo;
+Escópia;
+Ohrid;
+Escópia;
+|
+
+Qual é a capital da Albânia?;
+Durrës;
+Shkodër;
+Vlora;
+Tirana;
+Tirana;
+|
+
+Qual é a capital de Kosovo?;
+Prizren;
+Peja;
+Gjakova;
+Pristina;
+Pristina;
+|
+
+Qual é a capital da Bielorrússia?;
+Brest;
+Gomel;
+Mogilev;
+Minsk;
+Minsk;
+|
+
+Qual é a capital da Eslovênia que tem o rio Ljubljanica?;
+Zagreb;
+Sarajevo;
+Ljubljana;
+Podgorica;
+Ljubljana;
+|
+
+Qual é a capital do Haiti?;
+Cap-Haïtien;
+Gonaïves;
+Les Cayes;
+Porto Príncipe;
+Porto Príncipe;
+|
+
+Qual é a capital de Trinidad e Tobago?;
+San Fernando;
+Chaguanas;
+Arima;
+Port of Spain;
+Port of Spain;
+|
+
+Qual é a capital da Guiana?;
+Georgetown;
+Lethem;
+New Amsterdam;
+Linden;
+Georgetown;
+|
+
+Qual é a capital do Suriname?;
+Nieuw Nickerie;
+Lelydorp;
+Paramaribo;
+Moengo;
+Paramaribo;
+|
+
+Qual é a capital da Namíbia?;
+Walvis Bay;
+Swakopmund;
+Oshakati;
+Windhoek;
+Windhoek;
+|
+
+Qual é a capital de Botsuana?;
+Francistown;
+Maun;
+Gaborone;
+Kasane;
+Gaborone;
+|
+
+Qual é a capital da Zâmbia?;
+Kitwe;
+Ndola;
+Livingstone;
+Lusaca;
+Lusaca;
+|
+
+Qual é a capital do Zimbábue?;
+Bulawayo;
+Mutare;
+Gweru;
+Harare;
+Harare;
+|
+
+Qual é a capital de Ruanda?;
+Gisenyi;
+Butare;
+Gitarama;
+Quigali;
+Quigali;
+|
+
+Qual é a capital do Burundi?;
+Bujumbura;
+Gitega;
+Ngozi;
+Ruyigi;
+Gitega;
+|
+
+Qual é a capital de Uganda?;
+Entebbe;
+Jinja;
+Gulu;
+Campala;
+Campala;
+|
+
+Qual é a capital de Tanzânia (sede governamental)?;
+Dodoma;
+Dar es Salaam;
+Arusha;
+Mwanza;
+Dodoma;
+|
+
+Qual é a capital de Seychelles?;
+Victoria;
+Beau Vallon;
+Anse Royale;
+Anse Boileau;
+Victoria;
+|
+
+Qual é a capital das Maldivas?;
+Malé;
+Hulhumalé;
+Fuvahmulah;
+Addu City;
+Malé;
+|
+
+Qual é a capital de Singapura?;
+Johor Bahru;
+Kuala Lumpur;
+Singapura;
+Batam;
+Singapura;
+|
+
+Qual é a capital de Taiwan (Taipé Chinês)?;
+Hsinchu;
+Taichung;
+Kaohsiung;
+Taipé;
+Taipé;
+|
+
+Qual é a capital da Coreia do Norte?;
+Pyongyang;
+Hamhung;
+Chongjin;
+Nampo;
+Pyongyang;
+|
+
+Qual é a capital da Turcomênia (Turcomenistão)?;
+Daşoguz;
+Mary;
+Balkanabat;
+Asgabate;
+Asgabate;
+|
+
+Qual é a capital do Irlandês país vizinho do Reino Unido?;
+Cardiff;
+Edimburgo;
+Dublin;
+Belfast;
+Dublin;
+|
+
+Qual é a capital de Malta?;
+Sliema;
+Valeta;
+Birkirkara;
+Mdina;
+Valeta;
+|
+
+Qual é a capital de Luxemburgo?;
+Esch-sur-Alzette;
+Differdange;
+Dudelange;
+Luxemburgo;
+Luxemburgo;
+|
+
+Qual é a capital da Cidade do Vaticano?;
+Santa Marta;
+São Pedro;
+Vaticano;
+Laterano;
+Vaticano;
+|
+
+Qual é a capital do Principado de Mônaco na Riviera Francesa?;
+Monte Carlo;
+La Condamine;
+Mônaco;
+Fontvieille;
+Mônaco;
+|

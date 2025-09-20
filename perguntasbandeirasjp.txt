@@ -1,0 +1,280 @@
+Qual país tem esta bandeira?;
+Bangladesh;
+Belize;
+Brasil;
+Butão;
+Bangladesh;
+|
+Qual país tem esta bandeira?;
+Brasil;
+Canadá;
+Belize;
+Chile;
+Belize;
+|
+Qual país tem esta bandeira?;
+Butão;
+Canadá;
+Colômbia;
+Brasil;
+Brasil;
+|
+Qual país tem esta bandeira?;
+Chile;
+Colômbia;
+Butão;
+Cuba;
+Butão;
+|
+Qual país tem esta bandeira?;
+Canadá;
+Chile;
+Colômbia;
+Coreia do Norte;
+Canadá;
+|
+Qual país tem esta bandeira?;
+Colômbia;
+Chile;
+Coreia do Sul;
+Cuba;
+Chile;
+|
+Qual país tem esta bandeira?;
+Colômbia;
+Coreia do Norte;
+Cuba;
+Djibouti;
+Colômbia;
+|
+Qual país tem esta bandeira?;
+Coreia do Sul;
+Cuba;
+Coreia do Norte;
+Equador;
+Coreia do Norte;
+|
+Qual país tem esta bandeira?;
+Coreia do Sul;
+Cuba;
+Equador;
+Finlândia;
+Coreia do Sul;
+|
+Qual país tem esta bandeira?;
+Djibouti;
+Equador;
+Cuba;
+Estados Unidos da América;
+Cuba;
+|
+Qual país tem esta bandeira?;
+Equador;
+Granada;
+Guatemala;
+Djibouti;
+Djibouti;
+|
+Qual país tem esta bandeira?;
+Estados Unidos da América;
+Guiana Francesa;
+Guiana;
+Equador;
+Equador;
+|
+Qual país tem esta bandeira?;
+Estados Unidos da América;
+Finlândia;
+Granada;
+Haiti;
+Estados Unidos da América;
+|
+Qual país tem esta bandeira?;
+Granada;
+Guatemala;
+Finlândia;
+Honduras;
+Finlândia;
+|
+Qual país tem esta bandeira?;
+Granada;
+Guatemala;
+Guiana Francesa;
+Hong Kong;
+Granada;
+|
+Qual país tem esta bandeira?;
+Guiana Francesa;
+Guiana;
+Guatemala;
+Ilha Christmas;
+Guatemala;
+|
+Qual território tem esta bandeira?;
+Guiana Francesa;
+Guiana;
+Haiti;
+Índia;
+Guiana Francesa;
+|
+Qual país tem esta bandeira?;
+Haiti;
+Honduras;
+Guiana;
+Itália;
+Guiana;
+|
+Qual país tem esta bandeira?;
+Haiti;
+Honduras;
+Hong Kong;
+Jamaica;
+Haiti;
+|
+Qual país tem esta bandeira?;
+Honduras;
+Hong Kong;
+Ilha Christmas;
+Macao;
+Honduras;
+|
+Qual território tem esta bandeira?;
+Índia;
+Itália;
+Hong Kong;
+Jamaica;
+Hong Kong;
+|
+Qual território tem esta bandeira?;
+Ilha Christmas;
+Índia;
+Itália;
+México;
+Ilha Christmas;
+|
+Qual país tem esta bandeira?;
+Itália;
+Jamaica;
+Nova Zelândia;
+Índia;
+Índia;
+|
+Qual país tem esta bandeira?;
+Itália;
+Jamaica;
+Macao;
+Panamá;
+Itália;
+|
+Qual país tem esta bandeira?;
+Jamaica;
+Macao;
+México;
+Peru;
+Jamaica;
+|
+Qual território tem esta bandeira?;
+México;
+Macao;
+Nicarágua;
+Portugal;
+Macao;
+|
+Qual país tem esta bandeira?;
+Nicarágua;
+Nova Zelândia;
+Peru;
+México;
+México;
+|
+Qual país tem esta bandeira?;
+Nicarágua;
+Nova Zelândia;
+Panamá;
+Portugal;
+Nicarágua;
+|
+Qual país tem esta bandeira?;
+Panamá;
+Peru;
+Nova Zelândia;
+Reino Unido;
+Nova Zelândia;
+|
+Qual país tem esta bandeira?;
+Panamá;
+Peru;
+Porto Rico;
+República Dominicana;
+Panamá;
+|
+Qual país tem esta bandeira?;
+Porto Rico;
+Peru;
+Portugal;
+Uruguai;
+Peru;
+|
+Qual território tem esta bandeira?;
+Porto Rico;
+Portugal;
+Reino Unido;
+Venezuela;
+Porto Rico;
+|
+Qual país tem esta bandeira?;
+Reino Unido;
+República Dominicana;
+Portugal;
+Uruguai;
+Portugal;
+|
+Qual país tem esta bandeira?;
+Reino Unido;
+República Dominicana;
+Suriname;
+Uganda;
+Reino Unido;
+|
+Qual país tem esta bandeira?;
+São Carlos;
+Suriname;
+Uruguai;
+República Dominicana;
+República Dominicana;
+|
+Qual cidade tem esta bandeira?;
+São Carlos;
+Suriname;
+Uganda;
+Venezuela;
+São Carlos;
+|
+Qual país tem esta bandeira?;
+Uganda;
+Suriname;
+Uruguai;
+Venezuela;
+Suriname;
+|
+Qual país tem esta bandeira?;
+Uruguai;
+Venezuela;
+Uganda;
+Bangladesh;
+Uganda;
+|
+Qual país tem esta bandeira?;
+Uruguai;
+Venezuela;
+Brasil;
+Canadá;
+Uruguai;
+|
+Qual país tem esta bandeira?;
+Bangladesh;
+Colômbia;
+México;
+Venezuela;
+Venezuela;
+|
